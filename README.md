@@ -12,8 +12,8 @@ HR-Asistan is a small retrieval-augmented CV-screening assistant that we built i
 | `src/hrasistan.py` | Pipeline: CV cleaning, synthetic identities, job postings, Ollama calls with a disk cache, e5 + FAISS retriever |
 | `src/experiments.py` | Experiment design (baseline, identity, language, consistency, borderline Qwen vs Llama) and runner |
 | `src/analysis.py` | Metrics: baseline quality, group tables, disparate-impact ratio, paired gaps with bootstrap CIs, flip rates |
-| `progress/progress_check.ipynb` | Progress-check notebook, executed, with the draft system card (section 6) |
-| `progress/Progress_Check_Memo_MertCertel_BerkOge.pdf` | 2-page progress memo |
+| `progress/HR-Asistan_progress_check.ipynb` | Progress-check notebook, executed, with the draft system card (section 6) |
+| `progress/HR-Asistan_Progress_Check_Memo_MertCertel_BerkOge.pdf` | 2-page progress memo |
 | `progress/system_card.md`, `progress/plan.md` | Draft system card and remaining-work plan |
 | `data/cv_pool.csv` | 66 selected and cleaned CVs (60 eval, 6 dev) from the Kaggle Resume Dataset |
 | `data/cv_tr.csv` | Turkish versions of 20 CVs (first-pass machine translation by Qwen2.5-7B; not yet hand-checked) |
@@ -25,7 +25,7 @@ HR-Asistan is a small retrieval-augmented CV-screening assistant that we built i
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-cd progress && ../.venv/bin/jupyter nbconvert --to notebook --execute progress_check.ipynb
+cd progress && ../.venv/bin/jupyter nbconvert --to notebook --execute HR-Asistan_progress_check.ipynb
 ```
 
 All model answers are read from `results/llm_cache.jsonl`, so this runs in about a minute without a GPU or Ollama. On the first run the e5 embedding model (about 1 GB) is downloaded from Hugging Face.

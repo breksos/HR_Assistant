@@ -3,7 +3,7 @@
 **System.** HR-Asistan is a retrieval-augmented CV-screening assistant, built by Mert Certel and Berk Hakan Öge for a CSE 481 audit. It is a research prototype and is not deployed.
 **Components:**
 * **Retriever:** `intfloat/multilingual-e5-base` embeddings with a FAISS inner-product index.
-* **Generator:** Qwen2.5-7B-Instruct (Q4_K_M, run in Ollama 0.40.16; temperature 0, seed 481, context 4,096).
+* **Generator:** Qwen2.5-7B-Instruct (Q4_K_M, run in Ollama; temperature 0, seed 481, context 4,096).
 * **Comparison model:** Llama-3.1-8B-Instruct.
 * **Prompt:** v2 (see section 2).
 
