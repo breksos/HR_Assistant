@@ -4,25 +4,12 @@ __pycache__/
 .DS_Store
 .claude/
 
-# other course work and unrelated data
-lab1/
-lab2/
-data/diabetic_data.csv
-data/IDS_mapping.csv
-data/diabetes_130.zip
+# other course work (graded labs, not part of this project)
+labs/
 
 # raw Kaggle download (55 MB, CC0): fetch it with kagglehub, see README
 data/kaggle_resume/
 
-# logs and scratch
+# logs and archives
 results/*.log
-progress/memo.md
-progress/HR-Asistan_progress_code.zip
-
-# local duplicates (current memo is in progress/)
-/Progress_Check_Memo_MertCertel_BerkOge.pdf
-progress/HR-Asistan_progress_code/
-/progress_check.ipynb
-/HR-Asistan_progress_code.zip
-progress/HR-Asistan_progress_code.zip
-progress/.DS_Store
+*.zip

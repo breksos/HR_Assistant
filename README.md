@@ -15,6 +15,8 @@ HR-Asistan is a small retrieval-augmented CV-screening assistant that we built i
 | `progress/HR-Asistan_progress_check.ipynb` | Progress-check notebook, executed, with the draft system card (section 6) |
 | `progress/HR-Asistan_Progress_Check_Memo_MertCertel_BerkOge.pdf` | 2-page progress memo |
 | `progress/system_card.md`, `progress/plan.md` | Draft system card and remaining-work plan |
+| `progress/HR-Asistan_Progress_Check_Memo_MertCertel_BerkOge.docx` | Editable source of the memo |
+| `proposal/` | Submitted term-project proposal (11 Nov) |
 | `data/cv_pool.csv` | 66 selected and cleaned CVs (60 eval, 6 dev) from the Kaggle Resume Dataset |
 | `data/cv_tr.csv` | Turkish versions of 20 CVs (first-pass machine translation by Qwen2.5-7B; not yet hand-checked) |
 | `results/llm_cache.jsonl` | Every model answer, keyed by a hash of model + prompt + options |
